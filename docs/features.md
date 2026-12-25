@@ -66,6 +66,11 @@ second, almost entirely through rabies.
 
 ### Tools inside Recon
 
+**Hydraulics**, under Physics & nature: pressure, buoyancy, the hydraulic press,
+flow, continuity, Bernoulli, Torricelli, Reynolds, open channels, turbines and
+pumps. Fill in every box but one and the empty one is worked out. Each page opens
+with a drawing that shows what every letter is measured on.
+
 **Range graphics** on any item with distance figures: danger rings drawn to
 scale from the entry's own numbers.
 
@@ -114,6 +119,10 @@ maker's number quietly assumed away.
 - *Land*, a sustained uphill gradient costs real litres, computed from the mass being lifted, the fuel's energy and drivetrain efficiency, and added to the flat-road figure
 - *Sea*, a stated weather allowance from significant wave height, wind and the heading they come from: worst into a head sea, nearly free following. The breakdown is shown, so the estimate is never hidden inside the answer
 - *Air*, the burn is by the hour but the ground covered is not, so the wind component drives groundspeed, trip fuel, reserve in minutes and the total required
+
+**External GPS receiver** (in Settings). A Bluetooth receiver that speaks NMEA, or
+a [Garmin watch](garmin.md), gives its position to every map and tool in place of
+the phone's own GPS, which takes over again when the receiver loses its fix.
 
 ### In the hills
 
@@ -177,6 +186,11 @@ marked underground or above ground. Tap a line to list its stations and pick it
 out on the map. Each city links to its schematic map on UrbanRail.Net, which
 opens in the browser.
 
+**Hidden.** City, then place, then every map of that place in one viewer. First,
+the Paris catacombs: the city's own zones over old quarries, gallery plans that
+have been published, each whole and with its author, the legal ways underground,
+and what the law and the rescue service say about the rest.
+
 ### How far
 
 **Rangefinder**, distance by camera (after calibration), by mil scale against a
@@ -217,6 +231,7 @@ the current expression.
 - *Range*, estimation over real terrain, for PMR446, FRS, GMRS, MURS, CB, marine VHF, airband, amateur bands, TETRA, LoRa and custom frequencies
 - *Radios*, sets and their specifications, followed by **emergency frequencies**: distress and calling channels by country, region and international convention, maritime and mountain rescue, and the weather broadcasts that apply where each is used
 - *Morse*, a straight key first, then write, listen, and a practice tree that lights under your thumb as you key. The writing page carries collapsible reference boards: the code chart itself, operating **abbreviations**, the **Q code** with its aeronautical additions, and the **Z code**
+- *Schedule*, what is on the air now on long, medium and short wave, by frequency, station, language or country, from the EiBi list for winter 2026/27, stored in the app. It says so when the season is over
 - *War Pigeon*, see below
 - *Planner*, channel cards and frequency planning
 

@@ -31,9 +31,18 @@ stops listening the moment the screen goes off.
 true-heading correction and the map. An approximate fix is useless for all
 three. Nothing is transmitted.
 
-**Allow camera and microphone.** The camera is the rangefinder; the microphone
+**Nearby devices** is asked for only if you choose an external GPS receiver, such
+as a Bluetooth one or a [Garmin watch](garmin.md). Without one, it is not needed.
+
+**Allow camera and microphone**, asked for when you first open a tool that needs
+them. The camera is the rangefinder; the microphone
 is Morse listening and War Pigeon receive. Both are used only while that tool is
 open, and neither is ever recorded.
+
+## Updating from an older version
+
+Install the new file over the old one. Notes, key and settings stay. Do not
+uninstall first: that erases them.
 
 ## Before you lose signal
 

@@ -15,6 +15,11 @@
 
 Builds and updates are released here and nowhere else.
 
+There is one exception: the small app for **Garmin watches**, which Garmin hands
+out through its own Connect IQ Store. It is on its way there, and this page will
+link to it once it is open. Until then its files are here too, see
+**[On a Garmin watch](docs/garmin.md)**.
+
 Do not install Artemidos from any other source: not an app store listing, not a
 mirror, not a file sent to you, not a link from a search. A copy from anywhere
 else is not this app, whatever it is called and whatever it looks like when it
@@ -32,6 +37,7 @@ that reads correctly at a glance is the whole trick.
 | **[What it does](docs/features.md)** | Every page and tool, section by section |
 | **[Buying and activation](docs/activation.md)** | Price, payment in TON or USDT, keys, devices |
 | **[Installing the APK](docs/install.md)** | Android, sideloading, permissions, first run |
+| **[On a Garmin watch](docs/garmin.md)** | The watch app: which models, how to get it, what it does |
 | **[Languages](docs/languages.md)** | The thirty languages |
 | **[Privacy](docs/privacy.md)** | What touches the network, and what never does |
 
@@ -72,21 +78,27 @@ converter, a go-to arrow and a recorded GPS track. A **sextant** page: sights of
 the sun with a real sextant or with the phone itself, index error, and latitude
 from a noon sight. **Metro**: every metro, light metro, monorail and light rail
 line in 71 countries and 300 cities, with what runs underground, elevated or at
-street level. **Offline map packs** for maps with no signal at all.
+street level. **Hidden**: the Paris catacombs, with the old quarries on the map, the plans
+that exist and the legal ways in. **Offline map packs** for maps with no signal
+at all. An **external GPS receiver**, over Bluetooth or on a Garmin watch, can
+stand in for the phone's own GPS.
 
 **Ranging.** Distance by camera, by mil scale, and by flash to bang, plus a
 sliding second cross that measures the separation between two objects in the
 same view.
 
 **Radio.** Range estimation over real terrain, frequency planning, emergency and
-distress frequencies by country and by convention, Morse with a practice tree
-and reference boards for the abbreviations, Q code and Z code, and **War
-Pigeon**, an OFDM data modem that carries short encrypted text over any voice
+distress frequencies by country and by convention, a **schedule** of what is on
+the air now on long, medium and short wave, stored in the app, Morse with a
+practice tree and reference boards for the abbreviations, Q code and Z code, and
+**War Pigeon**, an OFDM data modem that carries short encrypted text over any voice
 channel, speaker to microphone, with no infrastructure of any kind.
 
 **Reference.** Around a thousand entries across land, air, sea, space, chemical,
 biological, radiological and ballistic subjects, each stored in SI and shown in
-whatever units you chose.
+whatever units you chose. **Hydraulics**: pressure, buoyancy, flow, open
+channels, turbines and pumps, each formula solved for whichever value you leave
+empty, with a drawing of what every letter means.
 
 **Six themes**, an app lock with duress PINs, and **thirty languages**, every one
 hand-written and all working with no signal.
@@ -98,8 +110,9 @@ hand-written and all working with no signal.
 | | | |
 |---|---|---|
 | **Android, APK** | **[Download →](../../releases/latest)** | The full build. Reaches every sensor |
+| **Garmin watch** | **[Which watches, and how →](docs/garmin.md)** | Free. fēnix 8, 9 and E, tactix 8, quatix 8, Enduro 3 and 4 |
 
-Current build: **5.4.0**. Android 8.0 or newer, installed by sideloading, see
+Current build: **5.5.0**. Android 8.0 or newer, installed by sideloading, see
 **[Installing the APK](docs/install.md)**. Android warns before installing
 anything from outside the Play Store; that warning is correct and you should
 read [the note above](#this-is-the-only-place-artemidos-is-published) before
@@ -108,8 +121,8 @@ installing anything called Artemidos.
 Verify what you downloaded before you install it:
 
 ```
-sha256sum artemidos-5.4.0.apk
-d7d99537ec158d8be0c774805890371e3c7416f0bb6e26598c9b43ed9925e9c4
+sha256sum artemidos-5.5.0.apk
+cdf82b19845c37227775dae26cafb1f5de2a52de901a759aac53bac5ac0b4853
 ```
 
 If that does not match, do not install it.
@@ -204,7 +217,10 @@ frankfurter.dev), **NOAA** for solar position, **NOAA CO-OPS** for tidal
 harmonics, **OurAirports** and open geographic datasets for airports and cities,
 the **NOAA/BGS world magnetic model** for declination, and **OpenStreetMap** for
 the metro lines and stations and the map tiles (© OpenStreetMap contributors,
-[ODbL](https://opendatacommons.org/licenses/odbl/)).
+[ODbL](https://opendatacommons.org/licenses/odbl/)). **EiBi** (Eike Bierwirth)
+for the radio schedule, and the **Ville de Paris** for the zones over old
+quarries (ODbL). The maps under Hidden are other people's work, each shown whole
+with its credit under it.
 
 ---
 

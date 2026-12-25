@@ -2,8 +2,12 @@
 
 [← back](../README.md)
 
-No account. No analytics. No tracking. No advertising identifier. No third-party
-SDKs, no crash reporting, no attribution frameworks.
+No account. No analytics. No tracking. No advertising identifier. No crash
+reporting, no attribution frameworks.
+
+One piece of code inside is not ours: Garmin's Connect IQ Mobile SDK, which lets
+the app talk to a Garmin watch. It runs only when you choose, or have chosen, an
+external receiver, and it talks to the Garmin Connect app on the same phone.
 
 ## What can touch the network
 
@@ -33,6 +37,23 @@ listening. Neither is stored or transmitted.
 The notebook, the radio keys and the message log are held on the phone and sent
 nowhere. That is the design, and also the warning: nothing is backed up, so a
 lost phone loses them.
+
+## The Garmin watch app
+
+The [app for Garmin watches](garmin.md) reads the watch's position, compass,
+motion sensor and pressure to do its work.
+
+- **By itself** it keeps your tracks, your marked points and your pace settings
+  on the watch. Deleting the app deletes them.
+- **With the phone** it sends the position, the step count, the pressure, the
+  tracks and the marked points to Artemidos on your own phone, and nowhere else.
+  They travel through Garmin's Garmin Connect app, which pairs the two and is
+  covered by Garmin's own privacy policy, not by this page.
+
+Nothing from the watch reaches Atavistic Concept. We have no server that receives
+it, so there is nothing for us to show, correct or delete.
+
+Questions about privacy: **atavisticconcept@gmail.com**
 
 ## The app lock
 
