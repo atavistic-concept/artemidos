@@ -7,7 +7,7 @@ sideloading the APK from the Releases page of this repository.
 
 ## Steps
 
-1. Open **[Releases](../../releases)** and download the latest `.apk`.
+1. Open **[Releases](../../../releases)** and download the latest `.apk`.
 2. Android will warn that the file came from outside the Play Store. That
    warning is correct, and it is exactly the warning that should stop you
    installing a copy from anywhere other than here.
