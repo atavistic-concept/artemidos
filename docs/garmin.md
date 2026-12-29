@@ -28,11 +28,12 @@ wrist. If something is wrong on yours, write to
 
 ## Getting it
 
-**From Garmin's Connect IQ Store**, on the watch or on the phone. It has been
-sent to Garmin and is waiting for their review. The link will be here when it is
-open.
+**From Garmin's Connect IQ Store**, the easy way:
+**[Artemidos in the Connect IQ Store](https://apps.garmin.com/apps/aa892d2e-618d-48d1-b511-127bdd4ddacd)**.
+Open it on the phone that has your watch in Garmin Connect. Updates come through
+the store too.
 
-**By cable, today.** The [latest release](../../../releases/latest) has
+**By cable.** The [latest release](../../../releases/latest) has
 `artemidos-garmin-0.4.0.zip`, with one file for each model and a sheet that says
 which is yours. This way is for people used to it: the file goes into the folder
 `GARMIN/Apps` on the watch, and it is not updated by itself.

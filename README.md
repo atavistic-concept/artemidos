@@ -15,10 +15,9 @@
 
 Builds and updates are released here and nowhere else.
 
-There is one exception: the small app for **Garmin watches**, which Garmin hands
-out through its own Connect IQ Store. It is on its way there, and this page will
-link to it once it is open. Until then its files are here too, see
-**[On a Garmin watch](docs/garmin.md)**.
+There is one exception: the small app for **Garmin watches**, which is also in
+Garmin's own **[Connect IQ Store](https://apps.garmin.com/apps/aa892d2e-618d-48d1-b511-127bdd4ddacd)**,
+published by AtavisticConcept. See **[On a Garmin watch](docs/garmin.md)**.
 
 Do not install Artemidos from any other source: not an app store listing, not a
 mirror, not a file sent to you, not a link from a search. A copy from anywhere
@@ -110,7 +109,7 @@ hand-written and all working with no signal.
 | | | |
 |---|---|---|
 | **Android, APK** | **[Download →](../../releases/latest)** | The full build. Reaches every sensor |
-| **Garmin watch** | **[Which watches, and how →](docs/garmin.md)** | Free. fēnix 8, 9 and E, tactix 8, quatix 8, Enduro 3 and 4 |
+| **Garmin watch** | **[Connect IQ Store →](https://apps.garmin.com/apps/aa892d2e-618d-48d1-b511-127bdd4ddacd)** | Free. [Which watches, and how](docs/garmin.md): fēnix 8, 9 and E, tactix 8, quatix 8, Enduro 3 and 4 |
 
 Current build: **5.5.0**. Android 8.0 or newer, installed by sideloading, see
 **[Installing the APK](docs/install.md)**. Android warns before installing
